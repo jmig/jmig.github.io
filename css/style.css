@@ -1,10 +1,14 @@
 /* Light theme (default) */
 :root {
+  color-scheme: light dark;
   --bg-primary: #ffffff;
   --text-primary: #000000;
   --text-secondary: #4f4f4f;
   --accent-color: #4f4f4f;
   --accent-hover: #000000;
+  --link-color: #0b57d0;
+  --link-hover: #0842a0;
+  --border-color: #e0e0e0;
 }
 
 /* Dark theme - respects prefers-color-scheme */
@@ -15,6 +19,9 @@
     --text-secondary: #b0b0b0;
     --accent-color: #b0b0b0;
     --accent-hover: #ffffff;
+    --link-color: #7ab8ff;
+    --link-hover: #a8d1ff;
+    --border-color: #333333;
   }
 }
 
@@ -31,6 +38,16 @@ body {
   line-height: 1.5;
   color: var(--text-primary);
   background-color: var(--bg-primary);
+}
+
+a {
+  color: var(--link-color);
+  text-decoration: none;
+}
+
+a:hover {
+  color: var(--link-hover);
+  text-decoration: underline;
 }
 
 .container {
@@ -103,7 +120,7 @@ h1 {
 
 .divider {
   border: 0;
-  border-top: 1px solid var(--text-secondary);
+  border-top: 1px solid var(--border-color);
   margin: 20px 0;
 }
 
