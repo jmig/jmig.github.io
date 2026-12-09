@@ -1,5 +1,9 @@
-var s= $("#emailme").attr("href");
-s= s.replace("/", "mailto:");
-s= s.replace("emailme", "jerome");
-s= s.replace("at", "@");
-$("#emailme").attr("href",s);
+(() => {
+    const link = document.getElementById("emailme");
+    if (!link) return;
+
+    const { user, domain } = link.dataset;
+    if (user && domain) {
+        link.href = `mailto:${user}@${domain}`;
+    }
+})();
