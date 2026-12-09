@@ -121,10 +121,24 @@ h1 {
   display: block;
 }
 
+#emailme {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3em;
+}
+
+#emailme:hover {
+  text-decoration: none;
+}
+
+#emailme:hover span {
+  text-decoration: underline;
+}
+
 .icon-envelope {
   width: 1em;
   height: 1em;
-  vertical-align: -0.125em;
+  flex-shrink: 0;
 }
 
 .divider {
