@@ -105,7 +105,7 @@ h1 {
 
 .social a {
   display: inline-block;
-  margin: 0 6px;
+  padding: 6px;
   color: var(--accent-color);
 }
 
