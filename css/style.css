@@ -43,11 +43,18 @@ body {
 a {
   color: var(--link-color);
   text-decoration: none;
+  transition: color 0.15s ease;
 }
 
 a:hover {
   color: var(--link-hover);
   text-decoration: underline;
+}
+
+a:focus-visible {
+  outline: 2px solid var(--link-color);
+  outline-offset: 3px;
+  border-radius: 4px;
 }
 
 .container {
@@ -102,8 +109,10 @@ h1 {
   color: var(--accent-color);
 }
 
-.social a:hover {
+.social a:hover,
+.social a:focus-visible {
   color: var(--accent-hover);
+  text-decoration: none;
 }
 
 .icon-social {
